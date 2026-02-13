@@ -1,0 +1,201 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For My Favorite Potatooo 🎀</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+        
+        body {
+            <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For My Favorite Potatooo 🎀</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+        
+        body {
+            background-color: #ffe5ed; 
+            background-image: radial-gradient(#ffb3c6 8%, transparent 8%), radial-gradient(#ffb3c6 8%, transparent 8%);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+            font-family: 'Fredoka', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            overflow: hidden; /* Keeps the "No" button contained initially */
+            touch-action: manipulation;
+        }
+
+        #main-card {
+            background: white;
+            padding: 25px;
+            border-radius: 40px;
+            border: 6px solid #ff4d6d;
+            box-shadow: 0 10px 0px #ffb3c6;
+            z-index: 10;
+            width: 85%;
+            max-width: 320px;
+            text-align: center;
+            position: relative;
+        }
+
+        .bow-icon { font-size: 45px; position: absolute; top: -35px; left: 50%; transform: translateX(-50%); }
+        h1 { color: #ff4d6d; font-size: 1.5rem; margin: 10px 0; line-height: 1.2; }
+        
+        .buttons-container { 
+            margin-top: 25px; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            min-height: 140px;
+        }
+
+        button { 
+            padding: 15px 40px; 
+            font-size: 1.2rem; 
+            border: none; 
+            border-radius: 50px; 
+            cursor: pointer; 
+            font-family: 'Fredoka', sans-serif; 
+            font-weight: 700; 
+            width: 80%;
+            transition: transform 0.1s ease;
+        }
+
+        #yesBtn { 
+            background-color: #ff4d6d; 
+            color: white; 
+            box-shadow: 0 5px 0 #c9184a; 
+            z-index: 5;
+        }
+
+        #noBtn { 
+            background-color: #fff; 
+            color: #ff4d6d; 
+            border: 3px solid #ff4d6d; 
+            position: relative;
+            z-index: 999;
+            box-shadow: 0 5px 0 #ffb3c6;
+        }
+
+        #celebration { display: none; width: 100%; padding: 20px 0; background: #fffafa; text-align: center; }
+        
+        .memory-card { 
+            background: white; 
+            border-radius: 25px; 
+            margin: 20px auto; 
+            border: 4px solid #ffb3c6; 
+            overflow: hidden; 
+            width: 90%; 
+            max-width: 450px; 
+            box-shadow: 0 8px 20px rgba(255, 179, 198, 0.3);
+        }
+        
+        .memory-card img { width: 100%; height: auto; display: block; }
+        .memory-text { padding: 15px; text-align: left; }
+        .memory-text h3 { color: #ff4d6d; margin: 0; font-size: 1.1rem; }
+        .memory-text p { font-size: 0.95rem; color: #555; margin-top: 5px; }
+
+        .falling { position: fixed; top: -50px; z-index: 1000; pointer-events: none; animation: fall linear forwards; }
+        @keyframes fall { to { transform: translateY(110vh) rotate(360deg); } }
+    </style>
+</head>
+<body>
+    <audio id="bgMusic" loop><source src="music.mp3" type="audio/mpeg"></audio>
+
+    <div id="main-card">
+        <div class="bow-icon">🎀</div>
+        <img src="cover.png" alt="Hello Kitty Surprise" style="width:100%; border-radius: 20px; margin-bottom: 10px;">
+        <h1>Hi Jamoon! Will you be my Valentine?</h1>
+        <div class="buttons-container">
+            <button id="yesBtn" onclick="showLove()">YES!</button>
+            <button id="noBtn" onmouseover="moveButton()" ontouchstart="moveButton()">No</button>
+        </div>
+    </div>
+
+    <div id="celebration">
+        <h1 style="color: #ff4d6d; padding: 0 10px;">THANK YOU SOOOO MUCH POTATOOO! 😍🎀</h1>
+        <p style="color: #ff758f;"><i>"I still remember, third of November(iykyk)..."</i></p>
+        
+        <div class="memory-card">
+            <img src="photo1.jpg">
+            <div class="memory-text"><h3>Our First Eye Contact(22/05/2024) 🎫</h3><p>At the Indiranagar road metro station... the first smile we shared, the first ever eye contact which we had, little did i know, that my life is going to be completely changed by my darlingggg.</p></div>
+        </div>
+
+        <div class="memory-card">
+            <img src="photo2.jpg">
+            <div class="memory-text"><h3>The Proposal ⏳</h3><p>The 16-day wait was worth it for those three magical words .It was weird but at the same time, one of the most happiest moments in my life.</p></div>
+        </div>
+
+        <div class="memory-card">
+            <img src="photo3.jpg">
+            <div class="memory-text"><h3>First Movie & Hug 🍿</h3><p>First Movie Date & Hug(17/11/2024) 🍿</h3><p>Carrying you at the cubbon park and the metro station, Despicable Me 4 was just running on the screen, meanwhile, our eyes were completely immersed on each other, feeding popcorns and trying it yk :).And that hesitant, everlasting metro hug(i didnt bath for 2 days after that).</p></div>
+        </div>
+
+        <div class="memory-card">
+            <img src="photo4.jpg">
+            <div class="memory-text"><h3>A Memorable Birthday(22/09/2024) 🎂</h3><p>On your first birthday with me, Thalapathy’s movie and a Punjabi brunch, the cake which you made, which made my heart melt. A night I couldn't sleep! Reliving our first kiss, confused yet cute!</p></div>
+        </div>
+
+        <div class="memory-card">
+            <img src="photo5.jpg">
+            <div class="memory-text"><h3>First Diwali 🪔(03/11/2024)</h3><p>In-between all those crackers bursting, we share our first intense kisses(ngl you made me so hard).I also had my first proper Bengali lunch(mate it was sososoo good).You made that as one of my best Diwalis ever.</p></div>
+        </div>
+
+        <div style="background: white; padding: 25px; border-radius: 30px; border: 3px dashed #ff4d6d; margin: 40px auto; width: 85%;">
+            <h2 style="color: #ff4d6d;">Babbyyy, you are my "Heather," my best friend, and my whole world. 
+                    From the Instagram group chat to this very moment, every memory we've shared is a treasure I'll hold onto forever. 
+                    Thank you for being the beautiful person you are and for making me so happy. 
+                    I can't wait to make a million more memories with you.
+                      I will love you forever and ever💖 </p>
+        </div>
+    </div>
+
+    <script>
+        function moveButton() {
+            const btn = document.getElementById('noBtn');
+            btn.style.position = 'fixed'; // Breaks out of card for full-screen chase
+
+            const padding = 50;
+            const maxX = window.innerWidth - btn.offsetWidth - padding;
+            const maxY = window.innerHeight - btn.offsetHeight - padding;
+            
+            const randomX = Math.max(padding, Math.floor(Math.random() * maxX));
+            const randomY = Math.max(padding, Math.floor(Math.random() * maxY));
+            
+            btn.style.left = randomX + 'px';
+            btn.style.top = randomY + 'px';
+        }
+
+        function createFalling() {
+            const items = ['🎀', '🌸', '💖', '🍓', '☁️'];
+            const item = document.createElement('div');
+            item.innerHTML = items[Math.floor(Math.random() * items.length)];
+            item.classList.add('falling');
+            item.style.left = Math.random() * 100 + 'vw';
+            item.style.fontSize = '25px';
+            item.style.animationDuration = (Math.random() * 2 + 3) + 's';
+            document.body.appendChild(item);
+            setTimeout(() => item.remove(), 5000);
+        }
+
+        function showLove() {
+            document.getElementById('main-card').style.display = 'none';
+            document.getElementById('noBtn').style.display = 'none';
+            document.getElementById('celebration').style.display = 'block';
+            document.body.style.overflow = 'auto'; // Re-enable scrolling for memories
+            document.getElementById('bgMusic').play();
+            setInterval(createFalling, 200);
+        }
+    </script>
+</body>
+</html>
+        
